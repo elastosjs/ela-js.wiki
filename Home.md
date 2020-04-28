@@ -1,4 +1,4 @@
-Welcome to the ela-js wiki!
+## Welcome to the ela-js wiki
 
 Our docs can be found at: https://docs.elajs.com
 
